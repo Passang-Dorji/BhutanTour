@@ -12,7 +12,7 @@ export default function AboutPage() {
 		}
 	};
 	return (
-		<div className="-mt-24 font-sans min-h-screen flex flex-col items-center justify-center p-8 sm:p-20 bg-gradient-to-b from-sky-300 via-sky-200 to-sky-100">
+		<div className=" font-sans min-h-screen flex flex-col items-center justify-center p-8 sm:p-20 bg-gradient-to-b from-sky-300 via-sky-200 to-sky-100">
 			<main className="max-w-4xl text-center sm:text-left space-y-6">
 				<h1 className="text-4xl font-extrabold text-gray-800 border-b-4 border-gray-300 pb-2">
 					About Us

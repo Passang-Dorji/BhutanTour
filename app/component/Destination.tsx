@@ -5,70 +5,70 @@ export default function Destinations() {
 	const destinations = [
 		{
 			id: 1,
+			slug: "paro",
 			name: "Taktshang, Paro ",
 			image: "/taktshang1.jpeg",
-			// price: "From $1,299",
-			duration: "1 Days",
-			rating: 4.9,
+			// duration: "1 Days",
+			// rating: 4.9,
 			description:
 				"A place where myth meets majesty – Paro Taktsang is Bhutan’s crown jewel waiting for you",
 		},
 		{
 			id: 2,
+			slug: "punakha",
 			name: "Punakha Dzong",
 			image: "punadzong1.jpeg",
-			// price: "From $899",
-			duration: "2 Days",
-			rating: 4.8,
+			// duration: "2 Days",
+			// rating: 4.8,
 			description: "Stunning fortress built at the confluence of two rivers",
 		},
 		{
 			id: 3,
+			slug: "thimphu",
 			name: "Thimphu",
 			image: "/thimphu.jpeg",
-			// price: "From $1,899",
-			duration: "1 Days",
-			rating: 4.9,
+			// duration: "1 Days",
+			// rating: 4.9,
 			description:
 				"Perfect for blending modern Bhutanese life with tradition.The only capital city without traffic lights!",
 		},
 		{
 			id: 4,
+			slug: "dochula",
 			name: "Dochula Pass",
 			image: "/dochula.jpg",
-			// price: "From $1,599",
-			duration: "1 Days",
-			rating: 4.7,
+			// duration: "1 Days",
+			// rating: 4.7,
 			description:
 				"A high mountain pass with 360° views of the Himalayas.Features the 108 Druk Wangyal Chortens (stupas)",
 		},
 		{
 			id: 5,
+			slug: "bumthang",
 			name: "Bumthang",
 			image: "kajichortoen.jpeg",
-			// price: "From $1,199",
-			duration: "2 Days",
-			rating: 4.8,
+			// duration: "2 Days",
+			// rating: 4.8,
 			description:
 				"Known as the spiritual heartland of Bhutan.Stunning valleys, traditional villages, and local festivals",
 		},
 		{
 			id: 6,
+			slug: "phobjikha",
 			name: "Phobjikha",
 			image: "phobjikha.jpg",
-			// price: "From $2,299",
-			duration: "2 Days",
-			rating: 4.9,
+			// duration: "2 Days",
+			// rating: 4.9,
 			description:
 				"A beautiful glacial valley.Famous for black-necked cranes migrating here in winter.",
 		},
 		{
 			id: 7,
+			slug: "kabisa",
 			name: "Kabisa, Punakha",
 			image: "kajichortoen.jpeg",
-			// price: "From $2,299",
-			duration: "2 Days",
-			rating: 4.9,
+			// duration: "2 Days",
+			// rating: 4.9,
 			description:
 				"A beautiful glacial valley.Famous for black-necked cranes migrating here in winter.",
 		},
@@ -76,9 +76,8 @@ export default function Destinations() {
 			id: 8,
 			name: "Gasa",
 			image: "/gasa.jpeg",
-			// price: "From $2,299",
-			duration: "2 Days",
-			rating: 4.9,
+			// duration: "2 Days",
+			// rating: 4.9,
 			description:
 				"Set in a stunning glacial valley, Gasa is famed for its therapeutic hot springs, vibrant Tshechu festival, and as the starting point of the legendary Snowman Trek—one of the world’s most challenging Himalayan adventures.",
 		},
@@ -114,6 +113,7 @@ export default function Destinations() {
 					{destinations.slice(0, visibleCount).map((destination) => (
 						<div
 							key={destination.id}
+							id={destination.slug}
 							className="group cursor-pointer bg-white/50 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2"
 						>
 							<div className="relative overflow-hidden">
@@ -121,14 +121,14 @@ export default function Destinations() {
 									className="h-64 bg-cover bg-center group-hover:scale-110 transition-transform duration-700"
 									style={{ backgroundImage: `url(${destination.image})` }}
 								/>
-								<div className="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full">
+								{/* <div className="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full">
 									<div className="flex items-center space-x-1">
 										<Star className="h-4 w-4 text-yellow-400 fill-current" />
 										<span className="text-sm font-semibold">
 											{destination.rating}
 										</span>
 									</div>
-								</div>
+								</div> */}
 								{/* <div className="absolute bottom-4 left-4 bg-[#1f455d] text-white px-4 py-2 rounded-full font-semibold">
 									{destination.price}
 								</div> */}
@@ -144,7 +144,7 @@ export default function Destinations() {
 
 								<div className="flex items-center space-x-2 mb-4">
 									<Calendar className="h-4 w-4 text-gray-500" />
-									<span className="text-gray-500">{destination.duration}</span>
+									{/* <span className="text-gray-500">{destination.duration}</span> */}
 								</div>
 
 								<p className="text-gray-600 mb-4 leading-relaxed">

@@ -6,15 +6,16 @@ export default function Footer() {
 	const footerLinks = {
 		company: [
 			{ name: "About Us", href: "#" },
-			{ name: "Our Team", href: "#" },
-			{ name: "Careers", href: "#" },
-			{ name: "Press", href: "#" },
+			// { name: "Our Team", href: "#" },
+			// { name: "Careers", href: "#" },
+			// { name: "Press", href: "#" },
 		],
+
 		destinations: [
-			{ name: "Paro", href: "#" },
-			{ name: "Thimphu", href: "#" },
-			{ name: "Punakha", href: "#" },
-			{ name: "Bumthang", href: "#" },
+			{ name: "Paro", href: "#paro" },
+			{ name: "Thimphu", href: "#thimphu" },
+			{ name: "Punakha", href: "#punakha" },
+			{ name: "Bumthang", href: "#bumthang" },
 		],
 		support: [
 			{ name: "Help Center", href: "#" },

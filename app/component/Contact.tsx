@@ -14,12 +14,12 @@ export default function Contact() {
 		e.preventDefault();
 		if (isMobile) {
 			const mailtoUrl = `mailto:${ownerEmail}?subject=${encodeURIComponent(
-				subject
+				subject,
 			)}&body=${encodeURIComponent(message)}`;
 			window.open(mailtoUrl, "_blank");
 		} else {
 			const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(
-				ownerEmail
+				ownerEmail,
 			)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
 			window.open(gmailUrl, "_blank");
 		}
@@ -137,20 +137,26 @@ export default function Contact() {
 								<div className="bg-blue-100 p-3 rounded-lg">
 									<Mail className="h-6 w-6 text-blue-600" />
 								</div>
-								<div>
-									<h4 className="font-semibold text-gray-900 mb-1">Email</h4>
-									<p className="text-gray-600">drukkinley1989@gmail.com</p>
-									<p className="text-gray-500 text-sm">
-										We&apos;ll respond within 24 hours
-									</p>
-								</div>
+
+								<a
+									href="mailto:drukkinley1989@gmail.com"
+									className="block cursor-pointer"
+								>
+									<div>
+										<h4 className="font-semibold text-gray-900 mb-1">Email</h4>
+										<p className="text-gray-600">drukkinley1989@gmail.com</p>
+										<p className="text-gray-500 text-sm">
+											We&apos;ll respond within 24 hours
+										</p>
+									</div>
+								</a>
 							</div>
 
 							<div
 								onClick={() =>
 									window.open(
 										"https://www.google.com/maps?q=Changlam+Plaza,+Thimphu,+Bhutan",
-										"_blank"
+										"_blank",
 									)
 								}
 								className="flex items-start space-x-4 cursor-pointer hover:bg-blue-200 p-2 rounded-lg transition"
