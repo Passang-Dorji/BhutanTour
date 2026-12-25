@@ -47,9 +47,6 @@ export default async function DestinationPage({
 					<h1 className="text-4xl md:text-6xl font-bold text-[#1f455d] mb-5">
 						{destination.name}
 					</h1>
-					<p className="text-xl text-slate-600 max-w-3xl">
-						{destination.description}
-					</p>
 				</header>
 				{destination.photos.length > 0 && (
 					<div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-12">
@@ -86,27 +83,44 @@ export default async function DestinationPage({
 							{destination.attractions.map((attraction) => (
 								<article
 									key={attraction.name}
-									className="bg-white rounded-2xl p-6 shadow-sm"
+									className="bg-white rounded-2xl overflow-hidden shadow-sm"
 								>
-									<h3 className="text-xl font-semibold mb-2">
-										{attraction.name}
-									</h3>
-									<p className="text-slate-600 leading-relaxed">
-										{attraction.description}
-									</p>
+									{attraction.image && (
+										<img
+											src={attraction.image.src}
+											alt={attraction.image.alt}
+											className="w-full h-56 object-cover"
+											loading="lazy"
+										/>
+									)}
+									<div className="p-6">
+										<h3 className="text-xl font-semibold mb-2">
+											{attraction.name}
+										</h3>
+										<p className="text-slate-600 leading-relaxed">
+											{attraction.description}
+										</p>
+									</div>
 								</article>
 							))}
 						</div>
 					</section>
 					<section>
-						<h2 className="text-3xl font-bold text-[#1f455d] mb-5">
-							Things to do
-						</h2>
-						<ul className="list-disc pl-6 space-y-2 text-lg text-slate-600">
-							{destination.activities.map((activity) => (
-								<li key={activity}>{activity}</li>
+						<div className="pl-6 text-lg text-slate-600">
+							{destination.activities.map((activity, index) => (
+								<div key={index}>
+									<h2 className="text-3xl font-bold text-[#1f455d] mb-5">
+										{activity.name}
+									</h2>
+
+									<div className="space-y-4">
+										{activity.description.map((paragraph, i) => (
+											<p key={i}>{paragraph}</p>
+										))}
+									</div>
+								</div>
 							))}
-						</ul>
+						</div>
 					</section>
 				</div>
 			</div>
