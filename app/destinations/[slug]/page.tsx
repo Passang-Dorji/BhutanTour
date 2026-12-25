@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import {
 	destinations,
@@ -55,11 +56,18 @@ export default async function DestinationPage({
 								key={photo.src}
 								className={`overflow-hidden rounded-2xl ${index === 0 ? "sm:col-span-2" : ""}`}
 							>
-								<img
-									src={photo.src}
-									alt={photo.alt}
-									className={`w-full object-cover ${index === 0 ? "h-72 md:h-[28rem]" : "h-64"}`}
-								/>
+								<div
+									className={`relative w-full ${
+										index === 0 ? "h-72 md:h-[28rem]" : "h-64"
+									}`}
+								>
+									<Image
+										src={photo.src}
+										alt={photo.alt}
+										fill
+										className="object-cover"
+									/>
+								</div>
 							</div>
 						))}
 					</div>
@@ -86,12 +94,15 @@ export default async function DestinationPage({
 									className="bg-white rounded-2xl overflow-hidden shadow-sm"
 								>
 									{attraction.image && (
-										<img
-											src={attraction.image.src}
-											alt={attraction.image.alt}
-											className="w-full h-56 object-cover"
-											loading="lazy"
-										/>
+										<div className="relative w-full h-56">
+											<Image
+												src={attraction.image.src}
+												alt={attraction.image.alt}
+												fill
+												sizes="(max-width: 768px) 100vw, 50vw"
+												className="object-cover"
+											/>
+										</div>
 									)}
 									<div className="p-6">
 										<h3 className="text-xl font-semibold mb-2">

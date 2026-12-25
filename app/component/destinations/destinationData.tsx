@@ -284,49 +284,53 @@ export const destinations: Destination[] = [
 				],
 			},
 		],
-		photos: [{ src: "/phobjikha.jpg", alt: "Landscape of Phobjikha Valley" }],
+		photos: [{ src: "/wangduedz.jpeg", alt: "Landscape of Phobjikha Valley" }],
 	},
 	{
 		slug: "haa",
 		name: "Haa Valley",
 		description:
-			"A peaceful mountain valley of ancient temples, forests and rural traditions.",
+			"Haa is one of the most beautiful, peaceful, and culturally rich destinations in the western part of Bhutan.",
 		introduction: [
-			"Haa is a quiet western Bhutanese valley surrounded by high mountains, forests and traditional settlements. Opened to international tourism in 2002, it offers visitors a chance to experience village life, sacred temples and mountain scenery.",
+			"Haa is one of the most beautiful, peaceful, and culturally rich destinations in the western part of Bhutan. It is the administrative centre of Haa Dzongkhag and is located in a picturesque valley surrounded by high mountains, green forests, rivers, and traditional Bhutanese settlements. Haa is situated at an altitude of approximately 2,700 metres above sea level and is known for its cool climate, fresh air, and breathtaking natural scenery.",
+			"Haa was opened to international tourism in 2002. Since then, it has gradually developed as an attractive destination for visitors interested in nature, culture, history, adventure, and rural tourism. Compared with some of Bhutan's more popular destinations, Haa is relatively quiet and less crowded, making it suitable for tourists seeking a peaceful and authentic Bhutanese experience.",
+			"The valley is also famous for its traditional lifestyle, unique cultural practices, ancient Buddhist temples, beautiful agricultural landscapes, and warm hospitality. Most local people depend on agriculture and livestock farming, particularly potato cultivation, dairy farming, and other traditional farming activities. It is an ideal destination for cultural tourism, eco-tourism, rural tourism, adventure tourism, and nature-based tourism.",
 		],
 		attractions: [
 			{
-				name: "Lhakhang Karpo",
+				name: "Lhakhang Karpo (White Temple)",
+				image: { src: "/haavalley.jpeg", alt: "Lhakhang Karpo" },
 				description:
-					"The White Temple is an important religious landmark traditionally associated with the seventh century and local legends.",
+					"Lhakhang Karpo is one of the most important religious and historical landmarks in Haa. It is traditionally believed to have been established in the 7th century by Tibetan King SongtsenGampo as part of the 108 temples built across the Himalayan region. According to local legend, a white pigeon selected the location of this temple.The temple is the main seat of Haa's protective deity, Ap Chundu, and houses the district monastic body. Its traditional Bhutanese architecture, religious paintings, sacred statues, and peaceful surroundings attract both pilgrims and tourists.Visitors can explore the temple, observe religious architecture, learn about local beliefs, offer butter lamps, and experience the spiritual atmosphere",
 			},
 			{
-				name: "Lhakhang Nagpo",
+				name: "Lhakhang Nagpo (Black Temple)",
+				image: { src: "/lhakhangnapo.jpeg", alt: "Lhakhang Nagpo" },
 				description:
-					"The nearby Black Temple is associated with local guardian deities and a sacred underground pool.",
+					"Lhakhang Nagpo is another ancient and sacred temple located near Lhakhang Karpo. It is also traditionally associated with the 7th century and King SongtsenGampo. According to local legend, a black pigeon selected the location of this temple.The temple is smaller than Lhakhang Karpo but has great religious importance. It is associated with the local guardian deity Da Do Chen and is particularly interesting because of its sacred underground pool.Tourists can explore its historical background, observe traditional Buddhist architecture, learn about local legends, and understand the religious significance of the twin temples.",
 			},
 			{
 				name: "Chele La Pass",
+				image: { src: "/chelepass.jpeg", alt: "Chele La Pass" },
 				description:
-					"Connecting Paro and Haa, this high mountain pass offers prayer flags, forest scenery and Himalayan views on clear days.",
+					"Chele La is one of the highest motorable mountain passes in Bhutan, situated at approximately 3,988 metres above sea level. It connects the Paro and Haa valleys and is famous for its breathtaking Himalayan views.The pass is surrounded by dense forests of pine, fir, and rhododendron. Colourful prayer flags are displayed across the mountain landscape, creating a beautiful atmosphere. On clear days, visitors can enjoy spectacular views of Mount Jomolhari and Jichu Drake.Visitors can enjoy sightseeing, photography, short nature walks, snow viewing during winter, birdwatching, and mountain-view experiences.",
 			},
 			{
 				name: "Meri Puensum",
+				image: { src: "/haavalley.jpeg", alt: "Meri Puensum" },
 				description:
-					"The three sacred hills form a distinctive backdrop to Haa Valley and are associated with wisdom, compassion and power.",
+					"Meri Puensum, meaning the Three Brother Hills, is one of the most distinctive natural landmarks of Haa Valley. These three sacred mountains are associated with three important Buddhist qualities: wisdom, compassion, and power.The mountains provide a beautiful backdrop to the valley and hold religious and cultural significance for local communities.Mountain sightseeing, hiking, nature photography, landscape observation, and learning about local religious beliefs.",
 			},
 		],
 		activities: [
 			{
-				name: "Cultural Experiences in Paro apart from Sightseeing",
+				name: "Tourist Activities in Haa",
 				description: [
-					"Some recommended cultural activities include visiting traditional Bhutanese farmhouses, experiencing traditional Bhutanese cuisine, watching or participating in traditional archery, exploring local handicraft and souvenir shops, experiencing traditional Bhutanese hot stone baths where available, and attending Paro Tshechu, the famous annual religious festival, if visiting during the festival season.",
-
-					"Paro Tshechu is particularly attractive to international visitors because of its masked dances, religious performances, traditional costumes, and vibrant cultural atmosphere.",
+					"Haa offers a wide range of activities for domestic and international tourists. These activities allow visitors to enjoy the natural environment, explore cultural heritage, experience traditional food, and interact with local communities by Hiking and Trekking, Village Walks and Cultural Exploration,Traditional Food and Culinary Experiences, Fishing and River Experiences.",
 				],
 			},
 		],
-		photos: [],
+		photos: [{ src: "/haavalley.jpeg", alt: "Landscape of Phobjikha Valley" }],
 	},
 	{
 		slug: "trongsa",
