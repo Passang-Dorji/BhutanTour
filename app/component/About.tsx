@@ -73,7 +73,7 @@ export default function AboutPage() {
 				</div>
 				<div className="mx-auto text-left bg-gradient-to-b from-sky-300/20 via-sky-200/20 to-sky-100/20 rounded-lg shadow-lg hover:shadow-xl relative overflow-hidden">
 					<p className="text-lg text-gray-700 leading-relaxed p-5">
-						<span className="font-bold">Himalayan Sky View Tours</span> is
+						<span className="font-bold">Himalayan Sky View Tours</span> was
 						founded by an individual with extensive experience in the tourism
 						and hospitality industry, having previously worked as a Spa Manager,
 						Hotel Operations Manager, and freelance tour guide.
@@ -83,7 +83,7 @@ export default function AboutPage() {
 						personalized, and meaningful travel experiences. With practical
 						knowledge of hotel operations, guest services, and destination
 						guiding, the founder is committed to delivering quality services
-						while showcasing Bhutan&#39;s rich culture, traditions, natural
+						while showcasing Bhutan&apos;s rich culture, traditions, natural
 						beauty, and unique way of life.
 						<br />
 						The agency will focus on creating customized travel experiences,
@@ -91,8 +91,8 @@ export default function AboutPage() {
 						international visitors with local communities by exploring Himalayas
 						rich culture and serenity.
 						<br />
-						Beyond business development, the agency&#39;s broader objective is
-						to contribute to Bhutan&#39;s tourism industry, support local
+						Beyond business development, the agency&apos;s broader objective is
+						to contribute to Bhutan&apos;s tourism industry, support local
 						livelihoods, encourage responsible and sustainable tourism, and
 						proudly represent Bhutan as a distinctive destination in the
 						international market.
@@ -122,8 +122,8 @@ export default function AboutPage() {
 
 					<ul className="list-disc pl-6 space-y-2 text-lg text-gray-700 leading-relaxed ml-5 p-3">
 						<li>
-							Promote Bhutan's culture, traditions, nature, and unique identity
-							to international travellers.
+							Promote Bhutan&apos;s culture, traditions, nature, and unique
+							identity to international travellers.
 						</li>
 						<li>Deliver personalized and quality travel experiences.</li>
 						<li>
@@ -131,8 +131,8 @@ export default function AboutPage() {
 							stakeholders.
 						</li>
 						<li>
-							Contribute to sustainable tourism development and the country's
-							economy.
+							Contribute to sustainable tourism development and the
+							country&apos;s economy.
 						</li>
 					</ul>
 				</div>
