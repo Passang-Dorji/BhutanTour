@@ -9,7 +9,7 @@ export default function HomePage() {
 		"/punadzong1.jpeg",
 		"/dochula.jpg",
 		"/punadzongnight.jpeg",
-		"/kajichortoen.jpeg",
+		"/khamsum.jpeg",
 		"/gasa.jpeg",
 	];
 	const [index, setIndex] = useState(0);

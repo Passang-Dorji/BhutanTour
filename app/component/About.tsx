@@ -35,7 +35,7 @@ export default function AboutPage() {
 							className="aspect-square rounded-[4px]"
 						/>
 						<Image
-							src="/kajichortoen.jpeg"
+							src="/khamsum.jpeg"
 							alt="Yung Lean - Stardust"
 							width={300}
 							height={300}

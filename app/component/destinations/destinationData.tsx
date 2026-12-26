@@ -336,137 +336,94 @@ export const destinations: Destination[] = [
 		slug: "trongsa",
 		name: "Trongsa",
 		description:
-			"A historic mountain town at the heart of Bhutan’s royal heritage.",
+			"Trongsa is one of the most beautiful and historically significant destinations in central Bhutan",
 		introduction: [
-			"Trongsa sits among mountains and deep valleys in central Bhutan. Its history is closely connected with the Wangchuck dynasty: the first and second kings served as governors of Trongsa before becoming monarchs.",
+			"Trongsa is one of the most beautiful and historically significant destinations in central Bhutan. Located in Trongsa District, it lies along the East-West highway and is surrounded by spectacular mountains, deep valleys, and green forests.",
+			"The name Trongsa means “New Village”. The town is famous for its rich cultural heritage, traditional Bhutanese architecture, historical monuments, and scenic natural beauty.",
+			"Trongsa is particularly important in Bhutanese history because it is closely associated with the Wangchuck dynasty. The first and second kings of Bhutan served as Trongsa Penlop (governors of Trongsa) before becoming monarchs.",
+			"Today, Trongsa is an attractive destination for tourists interested in Bhutanese history, culture, architecture, nature, and rural lifestyles.",
 		],
 		attractions: [
 			{
 				name: "Trongsa Dzong",
+				image: { src: "/trongsadz.jpeg", alt: "Trongsa Dzong" },
 				description:
-					"The largest dzong in Bhutan occupies a ridge above the Mangde Chhu valley and has a strong connection to the monarchy.",
+					"Trongsa Dzong is the largest dzong in Bhutan and one of the country's most impressive historical fortresses. Built on a ridge overlooking the MangdeChhu valley, it offers magnificent views of the surrounding mountains.Important historical and religious center, Traditional Bhutanese architecture, beautiful courtyards, temples, and corridors. And Strong connection with the history of Bhutan's monarchy.",
 			},
 			{
 				name: "Ta Dzong (Trongsa Museum)",
+				image: { src: "/trongsatadz.jpeg", alt: "Ta Dzong" },
 				description:
-					"The historic watchtower above the dzong houses the Royal Heritage Museum and exhibits royal and religious objects.",
+					"Ta Dzong is a historic watchtower located above Trongsa Dzong. It has been converted into the Royal Heritage Museum.It displays the history of the Wangchuck dynasty, Exhibits royal possessions, religious objects, and traditional artefacts.Provides information about Bhutanese culture and heritage and offers beautiful views of Trongsa Dzong and the valley.",
 			},
 			{
 				name: "Chendebji Chorten",
+				image: { src: "/chendebji.jpeg", alt: "Chendebji Chortoen" },
 				description:
-					"This peaceful stupa on the highway between Trongsa and Wangdue Phodrang draws inspiration from Nepalese architecture.",
+					"Chendebji Chorten is a beautiful Buddhist stupa located along the highway between Trongsa and Wangdue Phodrang.Built in Nepalese architectural style.Inspired by the famous Boudhanath Stupa of Nepal.A peaceful place for prayer and meditation.An interesting stop for cultural sightseeing and photography.",
 			},
 		],
 		activities: [
 			{
-				name: "Cultural Experiences in Paro apart from Sightseeing",
+				name: "Other Tourist Activities in Trongsa",
 				description: [
-					"Some recommended cultural activities include visiting traditional Bhutanese farmhouses, experiencing traditional Bhutanese cuisine, watching or participating in traditional archery, exploring local handicraft and souvenir shops, experiencing traditional Bhutanese hot stone baths where available, and attending Paro Tshechu, the famous annual religious festival, if visiting during the festival season.",
-
-					"Paro Tshechu is particularly attractive to international visitors because of its masked dances, religious performances, traditional costumes, and vibrant cultural atmosphere.",
+					"Trongsa offers several activities beyond visiting historical and religious monuments. Trekking and hiking, Cultural and religious festivals, Experiencing Village and community tourism, Nature and adventure activities, Local food and handicraft experiences.",
 				],
 			},
 		],
-		photos: [],
+		photos: [{ src: "/trongsadz.jpeg", alt: "Landscape of Phobjikha Valley" }],
 	},
 	{
 		slug: "bumthang",
 		name: "Bumthang",
 		description:
-			"Explore ancient temples and beautiful valleys in Bhutan’s spiritual heartland.",
+			"Bumthang is one of the most beautiful and culturally significant tourist destinations in Bhutan...",
 		introduction: [
-			"Bumthang is known as Bhutan’s spiritual heartland for its ancient temples, monasteries and sacred sites. Its valleys also offer traditional villages, local food, festivals and opportunities for walking and cycling.",
+			"Bumthang is one of the most beautiful and culturally significant tourist destinations in Bhutan. Located in the central part of the country, it is often regarded as the spiritual heartland of Bhutan because of its many ancient temples, monasteries, sacred sites and rich Buddhist heritage.",
+			"Bumthang is a remarkable tourist destination that combines natural beauty, cultural heritage, religious significance and traditional Bhutanese lifestyles. From exploring ancient temples and historical monuments to enjoying beautiful valleys, trekking, cycling, local food and traditional festivals, Bumthang offers a wide range of experiences.",
+			"It is not only a destination for sightseeing but also a place where visitors can experience the authentic culture, spirituality and hospitality of Bhutan. Therefore, Bumthang has great potential for cultural tourism, spiritual tourism, rural tourism and sustainable tourism development.",
 		],
 		attractions: [
 			{
 				name: "Jambay Lhakhang",
+				image: { src: "/jambeylhakhang.jpeg", alt: "Jambey Lhakhang" },
 				description:
-					"One of Bhutan’s oldest temples, it is known for the Jambay Lhakhang Drup festival and its traditional performances.",
+					"Jambay Lhakhang is one of the oldest temples in Bhutan, believed to have been built in the 7th century by Tibetan King SongtsenGampo. It is an important religious and historical site. The famous Jambay Lhakhang Drup festival, featuring traditional mask dances and cultural performances, attracts many visitors.",
 			},
 			{
 				name: "Kurjey Lhakhang",
+				image: { src: "/kurjey.jpeg", alt: "Kurjey Lhakhang" },
 				description:
-					"A sacred pilgrimage site associated with Guru Rinpoche, set in a complex of three temples.",
+					"Kurjey Lhakhang is one of the most sacred Buddhist pilgrimage sites in Bhutan. It is associated with Guru Rinpoche, who is believed to have meditated here and left his body imprint on a rock. The complex consists of three main temples and is surrounded by beautiful natural scenery.",
 			},
 			{
 				name: "Tamshing Lhakhang",
+				image: { src: "/tamshing.jpeg", alt: "Tamshing Lhakhang" },
 				description:
-					"Founded by Pema Lingpa in 1501, this temple is known for its ancient Buddhist paintings and relics.",
+					"Tamshing Lhakhang was founded in 1501 by Pema Lingpa, a famous Bhutanese religious treasure discoverer. The temple is well known for its ancient Buddhist paintings, religious relics and historical importance.",
 			},
 			{
 				name: "Jakar Dzong",
+				image: { src: "/jakardz.jpeg", alt: "Jakar Dzong" },
 				description:
-					"The Castle of the White Bird overlooks the Choekhor Valley and offers panoramic views.",
+					"Jakar Dzong, also known as the Castle of the White Bird, is an important historical fortress overlooking the Choekhor Valley. It offers beautiful panoramic views of the surrounding landscape and represents Bhutanese traditional architecture.",
 			},
 			{
 				name: "Mebar Tsho (Burning Lake)",
+				image: { src: "/bruninglake.jpeg", alt: "Burning lake" },
 				description:
-					"This sacred site is associated with Pema Lingpa and the discovery of religious treasures.",
+					"Mebar Tsho, popularly known as Burning Lake, is a sacred site associated with Terton Pema Lingpa. According to religious history, he discovered sacred treasures from the lake while holding a burning butter lamp. Today, it is an important pilgrimage and sightseeing destination.",
 			},
 		],
 		activities: [
 			{
-				name: "Cultural Experiences in Paro apart from Sightseeing",
+				name: "Other Activities for Tourists in Bumthang",
 				description: [
-					"Some recommended cultural activities include visiting traditional Bhutanese farmhouses, experiencing traditional Bhutanese cuisine, watching or participating in traditional archery, exploring local handicraft and souvenir shops, experiencing traditional Bhutanese hot stone baths where available, and attending Paro Tshechu, the famous annual religious festival, if visiting during the festival season.",
-
-					"Paro Tshechu is particularly attractive to international visitors because of its masked dances, religious performances, traditional costumes, and vibrant cultural atmosphere.",
+					"Apart from visiting historical and religious sites, tourists can enjoy several interesting activities.Hiking and trekking, Experiencing traditional weaving, Farmhouse visits and hot stone baths, Food and culinary experiences, Festival and cultural experiences.",
 				],
 			},
 		],
-		photos: [],
-	},
-	{
-		slug: "gasa",
-		name: "Gasa",
-		description:
-			"A Himalayan district known for hot springs, festivals and spectacular trekking.",
-		introduction: [
-			"Gasa is known for its hot springs, the Gasa Tshechu festival and access to the challenging Snowman Trek.",
-		],
-		attractions: [
-			{
-				name: "Gasa hot springs",
-				description: "The hot springs are a popular place to relax.",
-			},
-		],
-		activities: [
-			{
-				name: "Cultural Experiences in Paro apart from Sightseeing",
-				description: [
-					"Some recommended cultural activities include visiting traditional Bhutanese farmhouses, experiencing traditional Bhutanese cuisine, watching or participating in traditional archery, exploring local handicraft and souvenir shops, experiencing traditional Bhutanese hot stone baths where available, and attending Paro Tshechu, the famous annual religious festival, if visiting during the festival season.",
-
-					"Paro Tshechu is particularly attractive to international visitors because of its masked dances, religious performances, traditional costumes, and vibrant cultural atmosphere.",
-				],
-			},
-		],
-		photos: [{ src: "/gasa.jpeg", alt: "A view of Gasa" }],
-	},
-	{
-		slug: "kabisa",
-		name: "Kabisa, Punakha",
-		description: "Explore the countryside of Punakha.",
-		introduction: [
-			"Kabisa is in Punakha, a valley known for its villages, rivers and cultural heritage.",
-		],
-		attractions: [
-			{
-				name: "Punakha Valley",
-				description:
-					"Explore the villages, rice fields and cultural sites of the surrounding valley.",
-			},
-		],
-		activities: [
-			{
-				name: "Cultural Experiences in Paro apart from Sightseeing",
-				description: [
-					"Some recommended cultural activities include visiting traditional Bhutanese farmhouses, experiencing traditional Bhutanese cuisine, watching or participating in traditional archery, exploring local handicraft and souvenir shops, experiencing traditional Bhutanese hot stone baths where available, and attending Paro Tshechu, the famous annual religious festival, if visiting during the festival season.",
-
-					"Paro Tshechu is particularly attractive to international visitors because of its masked dances, religious performances, traditional costumes, and vibrant cultural atmosphere.",
-				],
-			},
-		],
-		photos: [],
+		photos: [{ src: "/bruninglake.jpeg", alt: "Bumtang valley" }],
 	},
 ];
 
