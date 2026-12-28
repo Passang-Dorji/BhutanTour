@@ -57,6 +57,8 @@ export default function Navbar() {
 						Destinations
 					</button>
 
+					<Link href="/#tours" className="hover:text-blue-300 text-white">Tours</Link>
+
 					<button
 						onClick={() => scrollToSection("features")}
 						className="hover:text-blue-300 text-white"
@@ -86,21 +88,13 @@ export default function Navbar() {
 							{ name: "Home", id: "home" },
 							{ name: "About", id: "about" },
 							{ name: "Destinations", id: "destinations" },
+							{ name: "Tours", id: "tours" },
 							{ name: "Features", id: "features" },
 							// { name: "Testimonials", id: "testimonials" },
 							{ name: "Contact", id: "contact" },
 						].map(({ name, id }) => (
 							<li key={id} className="hover:bg-blue-500/50 rounded-md p-2">
-								<button
-									onClick={() => {
-										const section = document.getElementById(id);
-										if (section) section.scrollIntoView({ behavior: "smooth" });
-										setIsOpen(false);
-									}}
-									className="w-full text-left"
-								>
-									{name}
-								</button>
+								<Link href={`/#${id}`} onClick={() => setIsOpen(false)} className="block w-full text-left">{name}</Link>
 							</li>
 						))}
 					</ul>
