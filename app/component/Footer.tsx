@@ -20,7 +20,7 @@ export default function Footer() {
 		support: [
 			{ name: "Help Center", href: "#" },
 			{ name: "Safety", href: "#" },
-			{ name: "Cancellation", href: "#" },
+			{ name: "Cancellation", href: "/cancellation" },
 			{ name: "Contact Us", href: "#" },
 		],
 	};
